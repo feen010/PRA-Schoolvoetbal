@@ -8,6 +8,7 @@
 
         @fonts
 
+<<<<<<< Updated upstream
         <!-- Styles / Scripts -->
         @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
             @vite(['resources/css/app.css', 'resources/js/app.js'])
@@ -21,6 +22,48 @@
         <header class="w-full lg:max-w-4xl max-w-[335px] text-sm mb-6 not-has-[nav]:hidden">
             @if (Route::has('login'))
                 <nav class="flex items-center justify-end gap-4">
+=======
+<body class="bg-white text-slate-800 antialiased">
+
+    <!-- NAVIGATIEBALK -->
+    <header class="sticky top-0 z-50 border-b border-blue-100 bg-white/95 backdrop-blur-md">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
+
+            <!-- LOGO -->
+            <a href="/" class="flex items-center">
+                <img
+                    src="{{ asset('images/school.png') }}"
+                    alt="Schoolvoetbal logo"
+                    class="h-16 w-auto object-contain"
+                >
+            </a>
+
+            <!-- NAVIGATIE -->
+            <nav class="hidden items-center gap-8 md:flex">
+
+                <a href="/" class="font-semibold text-school-blue transition hover:text-school-primary">
+                    Dashboard
+                </a>
+
+                <a href="#toernooien" class="font-medium text-slate-600 transition hover:text-school-primary">
+                    Toernooien
+                </a>
+
+                <a href="#info" class="font-medium text-slate-600 transition hover:text-school-primary">
+                    Info
+                </a>
+
+                <a href="{{ route('spelregels') }}" class="font-medium text-slate-600 transition hover:text-school-primary">
+                    Spelregels
+                </a>
+
+            </nav>
+
+            <!-- LOGIN -->
+            <div class="flex items-center gap-3">
+
+                @if (Route::has('login'))
+>>>>>>> Stashed changes
                     @auth
                         <a
                             href="{{ url('/dashboard') }}"
@@ -149,6 +192,7 @@
                         <path d="M376.571 30.3656C356.603 30.3656 340.797 46.8497 340.797 67.1828C340.797 89.6597 356.094 104 378.661 104C391.29 104 399.354 99.1488 409.206 88.5848L398.189 80.0226C398.183 80.031 389.874 90.9895 377.468 90.9895C363.048 90.9895 356.977 79.3111 356.977 73.269H411.075C413.917 50.1328 398.775 30.3656 376.571 30.3656ZM357.02 61.0967C357.145 59.7487 359.023 43.3761 376.442 43.3761C393.861 43.3761 395.978 59.7464 396.099 61.0967H357.02Z" fill="currentColor" />
                     </svg>
 
+<<<<<<< Updated upstream
                     {{-- 13 --}}
                     <svg class="w-[438px] max-w-none relative -mt-[6.6rem] -ml-8 lg:ml-0 [--stroke-color:#1B1B18] dark:[--stroke-color:#FF750F]" viewBox="0 0 440 392" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <g class="mix-blend-darken dark:mix-blend-normal transition-all delay-300 opacity-100 duration-750 starting:opacity-0 text-[#1B1B18] dark:text-black">
@@ -162,6 +206,17 @@
                             <path d="M234.936 400.8C204.136 400.8 178.936 392.4 159.336 375.6C140.136 358.8 130.536 337 130.536 310.2H200.736C200.736 318.2 203.736 324.8 209.736 330C215.736 335.2 223.736 337.8 233.736 337.8C243.336 337.8 251.136 335 257.136 329.4C263.536 323.8 266.736 316.6 266.736 307.8C266.736 299.8 263.936 293.2 258.336 288C252.736 282.8 245.536 280.2 236.736 280.2H199.536V218.4H236.736C243.536 218.4 249.336 216 254.136 211.2C258.936 206.4 261.336 200.4 261.336 193.2C261.336 184.8 258.736 178.2 253.536 173.4C248.336 168.6 241.736 166.2 233.736 166.2C226.536 166.2 220.336 168.4 215.136 172.8C210.336 177.2 207.936 182.8 207.936 189.6H141.336C141.336 164.8 150.136 144.6 167.736 129C185.336 113 207.936 105 235.536 105C263.136 105 285.536 112.2 302.736 126.6C320.336 141 329.136 160 329.136 183.6C329.136 200.8 324.536 214.8 315.336 225.6C306.136 236 294.336 243.2 279.936 247.2C297.136 252 310.736 260.2 320.736 271.8C331.136 283.4 336.336 298 336.336 315.6C336.336 340.4 326.936 360.8 308.136 376.8C289.336 392.8 264.936 400.8 234.936 400.8Z" stroke="var(--stroke-color)" stroke-width="2.4" mask="url(#path-1-mask)"/>
                             <path d="M26.8714 167.6H1.67139V105.2H94.6714V400.2H26.8714V167.6Z" stroke="var(--stroke-color)" stroke-width="2.4" mask="url(#path-1-mask)"/>
                         </g>
+=======
+                <div class="flex flex-wrap justify-center gap-6 text-sm text-slate-300">
+
+                    <a href="/" class="transition hover:text-white">Dashboard</a>
+
+                    <a href="#toernooien" class="transition hover:text-white">Toernooien</a>
+
+                    <a href="#info" class="transition hover:text-white">Info</a>
+
+                    <a href="{{ route('spelregels') }}" class="transition hover:text-white">Spelregels</a>
+>>>>>>> Stashed changes
 
                         <g class="transition-all delay-400 opacity-100 duration-750 starting:opacity-0 motion-safe:starting:-translate-x-[26px] text-[#F3BEC7] dark:text-[#4B0600]">
                             <mask id="path-2-mask" maskUnits="userSpaceOnUse" x="25.3357" y="103" width="338" height="299" fill="black">
