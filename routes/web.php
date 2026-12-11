@@ -1,11 +1,14 @@
 <?php
 
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\WedstrijdschemaController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
 });
+
+Route::get('/wedstrijdschema', [WedstrijdschemaController::class, 'index'])->name('wedstrijdschema');
 
 Route::get('/dashboard', function () {
     return view('dashboard');
